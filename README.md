@@ -1,6 +1,7 @@
 # Gaines County Measles Outbreak — SIRV Mathematical Modeling
 
 **Manuscript Accepted for Copy Editing — *Journal of Emerging Investigators* (2026)**
+[Link to Paper]([url](https://emerginginvestigators.org/articles/25-288))
 
 This repository contains the mathematical modeling and data analysis code used to study the transmission dynamics of the 2025 measles outbreak in Gaines County, Texas, and evaluate the impact of MMR vaccination coverage.
 
