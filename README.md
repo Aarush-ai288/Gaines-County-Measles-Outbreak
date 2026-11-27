@@ -1,14 +1,14 @@
 # Gaines County Measles Outbreak — SIRV Mathematical Modeling
 
-**Manuscript Accepted for Copy Editing — *Journal of Emerging Investigators* (2026)**
-[Link to Paper]([url](https://emerginginvestigators.org/articles/25-288))
+**Published in *Journal of Emerging Investigators* (Oct 2026):** [Increasing MMR vaccination rates substantially reduces measles infections in Gaines County, Texas](https://emerginginvestigators.org/articles/25-288)  
+**DOI:** `10.59720/25-288`
 
-This repository contains the mathematical modeling and data analysis code used to study the transmission dynamics of the 2025 measles outbreak in Gaines County, Texas, and evaluate the impact of MMR vaccination coverage.
+This repository contains the mathematical modeling and data analysis code used to simulate the 2025 measles outbreak in Gaines County, Texas (413 of Texas's 762 confirmed cases) and evaluate the impact of MMR vaccination coverage.
 
-## Overview
-- **SIRV Epidemiological Model:** Formulated a system of ordinary differential equations (ODEs) tracking Susceptible ($S$), Infected ($I$), Recovered ($R$), and Vaccinated ($V$) populations.
-- **Parameter Estimation:** Used nonlinear least-squares curve fitting against public health case data to estimate transmission rates and reproduction numbers ($R_0$).
-- **Policy & Clinical Impact:** Presented findings to UTMB’s Director of Infection Control & Healthcare Epidemiology.
+## Key Findings & Methodology
+- **SIRV Epidemiological Model:** Formulated a system of ordinary differential equations (ODEs) tracking Susceptible ($S$), Infected ($I$), Recovered ($R$), and Vaccinated ($V$) populations calibrated to Texas Department of State Health Services data.
+- **Vaccination Coverage Simulations:** Modeled outbreak trajectories across vaccination thresholds—predicting ~528 infections at the baseline 82% MMR rate, dropping to 261 infections at 85% coverage, and just 6 total cases (33-day duration) at 95% coverage.
+- **Public Health Outreach:** Presented findings to UTMB’s Director of Infection Control & Healthcare Epidemiology.
 
 ## Tech Stack
 - **Language:** Python (Jupyter Notebook)
